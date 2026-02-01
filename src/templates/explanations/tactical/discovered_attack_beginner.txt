@@ -1,0 +1,2 @@
+This move creates a discovered attack! {move} moves the {moved_piece} from {moved_from} to {moved_to}, which reveals an attack from the {discovering_piece} on {discovering_square} against the {target_piece} on {target_square}.
+

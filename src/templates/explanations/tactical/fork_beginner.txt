@@ -1,0 +1,2 @@
+This move creates a fork! {move} attacks both {first_target_piece} on {first_target} and {second_target_piece} on {second_target}. Your opponent can only defend one piece, so you'll win the other one.
+

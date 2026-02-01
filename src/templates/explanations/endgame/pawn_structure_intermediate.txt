@@ -1,0 +1,2 @@
+This move affects the pawn structure. The position shows {white_isolated_pawns} isolated pawns for white and {black_isolated_pawns} for black. Passed pawns: white has {white_passed_pawns}, black has {black_passed_pawns}.
+

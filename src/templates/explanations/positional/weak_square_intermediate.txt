@@ -1,0 +1,2 @@
+This move highlights a weak square on {weak_square}. The {side} side has difficulty defending this square, as it can be attacked by {enemy_attackers} enemy pieces but only defended by {friendly_defenders} friendly pieces.
+

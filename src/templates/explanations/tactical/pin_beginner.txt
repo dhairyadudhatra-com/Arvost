@@ -1,0 +1,2 @@
+This move creates a pin! {move} pins the {pinned_piece} on {pinned_square} to the more valuable {valuable_piece} on {valuable_square}. The pinned piece cannot move without losing the valuable piece behind it.
+

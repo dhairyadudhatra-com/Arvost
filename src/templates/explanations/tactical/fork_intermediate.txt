@@ -1,0 +1,2 @@
+This move creates a fork! {move} uses the {attacking_piece} on {attacking_square} to attack both {first_target_piece} on {first_target} and {second_target_piece} on {second_target}. Since your opponent can only defend one of these pieces, you'll win material.
+

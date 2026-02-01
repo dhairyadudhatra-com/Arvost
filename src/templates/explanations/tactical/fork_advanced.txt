@@ -1,0 +1,2 @@
+This move creates a tactical fork! {move} deploys the {attacking_piece} on {attacking_square} to simultaneously attack {target_count} targets: {targets}. This double attack forces your opponent into a losing position, as they can only defend one target, guaranteeing material gain.
+

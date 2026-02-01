@@ -1,0 +1,2 @@
+This move creates a pin! {move} uses the piece on {attacking_square} to pin the {pinned_piece} on {pinned_square} to the more valuable {valuable_piece} on {valuable_square}. The pinned piece is now restricted in movement, as moving it would expose the more valuable piece to capture.
+

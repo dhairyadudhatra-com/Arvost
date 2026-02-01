@@ -1,0 +1,2 @@
+This move creates a skewer! {move} attacks the valuable {valuable_piece} on {valuable_square}, forcing it to move and exposing the {exposed_piece} on {exposed_square} behind it.
+
